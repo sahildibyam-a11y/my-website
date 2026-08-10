@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sony WH-1000XM6 — Flagship wireless noise-cancelling headphones, re-engineered for a world that never stops. Experience the pinnacle of audio engineering." />
+  <meta property="og:title" content="Sony WH-1000XM6 — Silence, Perfected." />
+  <meta property="og:description" content="Flagship wireless noise cancelling, re-engineered for a world that never stops." />
+  <title>Sony WH-1000XM6 — Silence, Perfected.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR — Apple-style sticky glassmorphism
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="nav-logo-sony">Sony</span>
+        <span class="nav-logo-sep">·</span>
+        <span class="nav-logo-product">WH‑1000XM6</span>
+      </div>
+      <ul class="nav-links" role="list">
+        <li><a href="#overview" class="nav-link" id="nav-overview">Overview</a></li>
+        <li><a href="#technology" class="nav-link" id="nav-technology">Headphones</a></li>
+        <li><a href="#earbud-section" class="nav-link" id="nav-earbud">Earbuds</a></li>
+        <li><a href="#specs" class="nav-link" id="nav-specs">Specs</a></li>
+        <li><a href="#buy" class="nav-link" id="nav-buy">Buy</a></li>
+      </ul>
+      <a href="#buy" class="nav-cta" id="nav-cta-btn">
+        <span>Experience Now</span>
+      </a>
+      <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
+    <ul class="mobile-nav-links" role="list">
+      <li><a href="#overview" class="mobile-nav-link">Overview</a></li>
+      <li><a href="#technology" class="mobile-nav-link">Headphones</a></li>
+      <li><a href="#earbud-section" class="mobile-nav-link">Earbuds</a></li>
+      <li><a href="#specs" class="mobile-nav-link">Specs</a></li>
+      <li><a href="#buy" class="mobile-nav-link">Buy</a></li>
+    </ul>
+    <a href="#buy" class="mobile-nav-cta">Experience WH‑1000XM6</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO — Dark cinematic intro above canvas
+  ═══════════════════════════════════════════ -->
+  <section class="hero-intro" id="overview" aria-labelledby="hero-headline">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span>Flagship · Wireless · Noise Cancelling</span>
+      </div>
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="hero-headline-line">Sony</span>
+        <span class="hero-headline-model">WH‑1000XM6</span>
+      </h1>
+      <p class="hero-tagline">Silence, perfected.</p>
+      <p class="hero-body">
+        Flagship wireless noise cancelling, re‑engineered<br class="br-desktop" />
+        for a world that never stops.
+      </p>
+      <div class="hero-actions">
+        <a href="#buy" class="btn-primary" id="hero-cta-btn">Experience WH‑1000XM6</a>
+        <a href="#specs" class="btn-ghost" id="hero-specs-link">See full specs</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-label">Scroll to explore</div>
+      <div class="scroll-chevrons">
+        <div class="chevron"></div>
+        <div class="chevron"></div>
+        <div class="chevron"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CANVAS SCROLLYTELLING ZONE — 400vh sticky
+  ═══════════════════════════════════════════ -->
+  <section class="canvas-zone" id="technology">
+    <div class="canvas-sticky" id="canvas-sticky">
+
+      <!-- The Canvas -->
+      <canvas id="product-canvas" aria-label="Sony WH-1000XM6 interactive disassembly animation"></canvas>
+
+      <!-- Ambient background glow layers -->
+      <div class="canvas-glow canvas-glow-left" aria-hidden="true"></div>
+      <div class="canvas-glow canvas-glow-right" aria-hidden="true"></div>
+
+      <!-- ── BEAT 1: Hero (0–15%) ── -->
+      <div class="story-panel panel-hero" id="panel-hero" aria-label="Hero section">
+        <div class="panel-hero-text">
+          <div class="panel-eyebrow" aria-hidden="true">
+            <span class="eyebrow-dot accent"></span>
+            Industry First
+          </div>
+          <h2 class="panel-headline gradient-text">Silence,<br/>perfected.</h2>
+          <p class="panel-body">The most advanced noise-cancelling technology ever engineered into a pair of headphones.</p>
+        </div>
+      </div>
+
+      <!-- ── BEAT 2: Engineering Reveal (15–40%) ── -->
+      <div class="story-panel panel-left panel-engineering" id="panel-engineering" id="technology" aria-label="Engineering section">
+        <div class="panel-card">
+          <div class="panel-eyebrow">
+            <span class="eyebrow-dot accent-blue"></span>
+            Engineering
+          </div>
+          <h2 class="panel-headline">Precision-engineered<br/>for silence.</h2>
+          <p class="panel-body">Custom 40mm drivers, sealed acoustic chambers, and optimized airflow deliver studio-grade clarity.</p>
+          <p class="panel-body">Every component is tuned for balance, power, and comfort—hour after hour.</p>
+          <ul class="panel-specs-list" role="list">
+            <li><span class="spec-icon">◈</span> Custom 40mm dynamic drivers</li>
+            <li><span class="spec-icon">◈</span> Sealed acoustic chambers</li>
+            <li><span class="spec-icon">◈</span> 30-hour battery life</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ── BEAT 3: Noise Cancelling (40–65%) ── -->
+      <div class="story-panel panel-right panel-nc" id="noise-cancelling" aria-label="Noise cancelling section">
+        <div class="panel-card panel-card-right">
+          <div class="panel-eyebrow">
+            <span class="eyebrow-dot accent-cyan"></span>
+            Adaptive Intelligence
+          </div>
+          <h2 class="panel-headline">Adaptive noise<br/>cancelling,<br/>redefined.</h2>
+          <div class="nc-feature-list" role="list">
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Multi-microphone array listens in every direction.</span>
+            </div>
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Real-time noise analysis adapts to your environment.</span>
+            </div>
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Your music stays pure — planes, trains, and crowds fade away.</span>
+            </div>
+          </div>
+          <div class="nc-stat">
+            <span class="nc-stat-number">−40<span class="nc-stat-unit">dB</span></span>
+            <span class="nc-stat-label">Noise reduction rating</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── BEAT 4: Sound & Upscaling (65–85%) ── -->
+      <div class="story-panel panel-left panel-sound" id="panel-sound" aria-label="Sound quality section">
+        <div class="panel-card">
+          <div class="panel-eyebrow">
+            <span class="eyebrow-dot accent-gold"></span>
+            Sound Science
+          </div>
+          <h2 class="panel-headline">Immersive,<br/>lifelike sound.</h2>
+          <p class="panel-body">High-performance drivers unlock detail, depth, and texture in every track.</p>
+          <p class="panel-body">AI-enhanced upscaling restores clarity to compressed audio, so every note feels alive.</p>
+          <div class="sound-features" role="list">
+            <div class="sound-badge" role="listitem">LDAC</div>
+            <div class="sound-badge" role="listitem">360 Reality Audio</div>
+            <div class="sound-badge" role="listitem">Hi-Res Wireless</div>
+            <div class="sound-badge" role="listitem">DSEE Extreme™</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── BEAT 5: Reassembly CTA (85–100%) ── -->
+      <div class="story-panel panel-cta" id="panel-cta" aria-label="Call to action section">
+        <div class="panel-cta-text">
+          <h2 class="panel-headline cta-headline">Hear everything.<br/>Feel nothing else.</h2>
+          <p class="cta-subheadline">WH‑1000XM6. Designed for focus,<br/>crafted for comfort.</p>
+          <p class="cta-micro">Engineered for airports, offices, and everything in between.</p>
+          <div class="cta-actions">
+            <a href="#buy" class="btn-primary" id="canvas-cta-btn">Experience WH‑1000XM6</a>
+            <a href="#specs" class="btn-ghost" id="canvas-specs-link">See full specs</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress indicator -->
+      <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true">
+        <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+      </div>
+
+      <!-- Frame counter (dev mode — hidden in production) -->
+      <div class="frame-counter" id="frame-counter" aria-hidden="true" style="display:none">
+        Frame: <span id="frame-num">1</span> / 300
+      </div>
+
+    </div><!-- /.canvas-sticky -->
+  </section><!-- /.canvas-zone -->
+
+  <!-- ═══════════════════════════════════════════
+       PRODUCT TRANSITION DIVIDER
+  ═══════════════════════════════════════════ -->
+  <section class="product-transition" id="earbud-section" aria-labelledby="earbud-transition-heading">
+    <div class="product-transition-inner">
+      <div class="pt-line" aria-hidden="true"></div>
+      <div class="pt-content">
+        <div class="pt-eyebrow">
+          <span class="eyebrow-dot accent-cyan"></span>
+          Also from Sony
+        </div>
+        <h2 class="pt-heading" id="earbud-transition-heading">
+          Introducing the
+          <span class="gradient-text-blue">LinkBuds Ultra</span>
+        </h2>
+        <p class="pt-body">True wireless earbuds, re-imagined from the inside out. Six microphones, two drivers, zero compromise.</p>
+        <div class="pt-product-toggle" role="tablist" aria-label="Product selector">
+          <button class="pt-toggle active" id="toggle-headphones" role="tab" aria-selected="true" aria-controls="technology">WH-1000XM6 Headphones</button>
+          <button class="pt-toggle" id="toggle-earbuds" role="tab" aria-selected="false" aria-controls="earbud-canvas-zone">LinkBuds Ultra Earbuds</button>
+        </div>
+      </div>
+      <div class="pt-line" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EARBUD CANVAS SCROLLYTELLING ZONE
+  ═══════════════════════════════════════════ -->
+  <section class="canvas-zone earbud-canvas-zone" id="earbud-canvas-zone">
+    <div class="canvas-sticky earbud-sticky" id="earbud-canvas-sticky">
+
+      <!-- The Earbud Canvas -->
+      <canvas id="earbud-canvas" aria-label="Sony LinkBuds Ultra interactive disassembly animation"></canvas>
+
+      <!-- Ambient glow layers -->
+      <div class="canvas-glow earbud-glow-left" aria-hidden="true"></div>
+      <div class="canvas-glow earbud-glow-right" aria-hidden="true"></div>
+
+      <!-- ── EARBUD BEAT 1: Hero (0–18%) ── -->
+      <div class="story-panel panel-hero earbud-panel" id="earbud-panel-hero" aria-label="Earbud hero section">
+        <div class="panel-hero-text earbud-hero-text">
+          <div class="panel-eyebrow earbud-eyebrow">
+            <span class="eyebrow-dot" style="background:#00D6FF"></span>
+            True Wireless · Open-Ear Design
+          </div>
+          <h2 class="panel-headline earbud-headline">Sound without<br/>boundaries.</h2>
+          <p class="panel-body earbud-body">The LinkBuds Ultra. Engineered for those who refuse to choose between hearing their music and hearing the world.</p>
+        </div>
+      </div>
+
+      <!-- ── EARBUD BEAT 2: Engineering (15–43%) ── -->
+      <div class="story-panel panel-left earbud-panel" id="earbud-panel-engineering" aria-label="Earbud engineering">
+        <div class="panel-card earbud-card">
+          <div class="panel-eyebrow earbud-eyebrow">
+            <span class="eyebrow-dot" style="background:#0050FF"></span>
+            Micro-Engineering
+          </div>
+          <h2 class="panel-headline earbud-headline-sm">Precision in<br/>every millimeter.</h2>
+          <p class="panel-body earbud-body">Packing six microphones, a custom-wound voice-coil driver, and full ANC into a 5-gram shell required a complete rethink of earbud architecture.</p>
+          <ul class="panel-specs-list" role="list">
+            <li><span class="spec-icon" style="color:#00D6FF">◈</span> 6mm dynamic driver, custom-wound coil</li>
+            <li><span class="spec-icon" style="color:#00D6FF">◈</span> Six precision microphones</li>
+            <li><span class="spec-icon" style="color:#00D6FF">◈</span> IPX4 water resistance</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ── EARBUD BEAT 3: ANC & Microphones (40–67%) ── -->
+      <div class="story-panel panel-right earbud-panel" id="earbud-panel-nc" aria-label="Earbud noise cancelling">
+        <div class="panel-card panel-card-right earbud-card">
+          <div class="panel-eyebrow earbud-eyebrow">
+            <span class="eyebrow-dot" style="background:#00D6FF"></span>
+            V1 Processor
+          </div>
+          <h2 class="panel-headline earbud-headline-sm">Silence in<br/>your pocket.</h2>
+          <div class="nc-feature-list" role="list">
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon earbud-nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Dual-layer noise cancelling blocks ambient noise in real time.</span>
+            </div>
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon earbud-nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>AI transparency mode blends world and music perfectly.</span>
+            </div>
+            <div class="nc-feature" role="listitem">
+              <div class="nc-icon earbud-nc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5 9l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span>Voice pickup clarity for crystal-clear calls anywhere.</span>
+            </div>
+          </div>
+          <div class="nc-stat" style="border-top-color:rgba(255,255,255,0.1)">
+            <span class="nc-stat-number" style="color:#F5F5F7">−36<span class="nc-stat-unit">dB</span></span>
+            <span class="nc-stat-label" style="color:rgba(255,255,255,0.4)">ANC rating — true wireless class</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── EARBUD BEAT 4: Sound (63–87%) ── -->
+      <div class="story-panel panel-left earbud-panel" id="earbud-panel-sound" aria-label="Earbud sound quality">
+        <div class="panel-card earbud-card">
+          <div class="panel-eyebrow earbud-eyebrow">
+            <span class="eyebrow-dot" style="background:#C4912A"></span>
+            Audio Architecture
+          </div>
+          <h2 class="panel-headline earbud-headline-sm">Audiophile soul.<br/>Earbud body.</h2>
+          <p class="panel-body earbud-body">A newly developed 6mm driver with a custom magnet system delivers sound that rivals headphones twice the size.</p>
+          <p class="panel-body earbud-body">DSEE Extreme AI upscaling and 360 Reality Audio bring concert-hall depth to streaming.</p>
+          <div class="sound-features" role="list">
+            <div class="sound-badge earbud-badge" role="listitem">DSEE Extreme™</div>
+            <div class="sound-badge earbud-badge" role="listitem">360 Reality Audio</div>
+            <div class="sound-badge earbud-badge" role="listitem">Bluetooth 5.3</div>
+            <div class="sound-badge earbud-badge" role="listitem">LDAC</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── EARBUD BEAT 5: CTA (83–100%) ── -->
+      <div class="story-panel panel-cta earbud-panel" id="earbud-panel-cta" aria-label="Earbud call to action">
+        <div class="panel-cta-text earbud-cta-text">
+          <h2 class="panel-headline earbud-cta-headline">Your world.<br/>Your soundtrack.</h2>
+          <p class="cta-subheadline" style="color:rgba(245,245,247,0.65)">LinkBuds Ultra. Engineered for people<br/>who live without limits.</p>
+          <p class="cta-micro" style="color:rgba(245,245,247,0.35)">IPX4 · 36hr total battery · Wireless charging case</p>
+          <div class="cta-actions">
+            <a href="#buy" class="btn-primary" id="earbud-cta-btn">Experience LinkBuds Ultra</a>
+            <a href="#earbud-specs" class="btn-ghost earbud-ghost" id="earbud-specs-link">See earbud specs</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress indicator -->
+      <div class="scroll-progress-bar" id="earbud-progress-bar" aria-hidden="true">
+        <div class="scroll-progress-fill" id="earbud-progress-fill" style="background: linear-gradient(90deg,#00D6FF,#0050FF)"></div>
+      </div>
+
+    </div><!-- /.earbud-sticky -->
+  </section><!-- /.earbud-canvas-zone -->
+
+  <!-- ═══════════════════════════════════════════
+       SPECS SECTION — Dark premium cards
+  ═══════════════════════════════════════════ -->
+  <section class="specs-section" id="specs" aria-labelledby="specs-heading">
+    <div class="specs-container">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <span class="eyebrow-dot accent-blue"></span>
+          Technical Specifications
+        </div>
+        <h2 class="section-heading" id="specs-heading">Built without<br/>compromise.</h2>
+        <p class="section-body">Every specification reflects a deliberate engineering decision—tuned for performance, comfort, and longevity.</p>
+      </div>
+
+      <div class="specs-grid" role="list">
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="12" stroke="url(#g1)" stroke-width="1.5"/>
+              <path d="M16 8v8l5 3" stroke="url(#g1)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="g1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">30<span class="spec-unit">hrs</span></div>
+          <div class="spec-card-label">Battery Life</div>
+          <div class="spec-card-detail">3-min quick charge = 3 hrs playback</div>
+        </div>
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="6" stroke="url(#g2)" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="12" stroke="url(#g2)" stroke-width="1" stroke-dasharray="3 3"/>
+              <defs><linearGradient id="g2" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">40<span class="spec-unit">mm</span></div>
+          <div class="spec-card-label">Driver Size</div>
+          <div class="spec-card-detail">Custom-tuned dynamic driver</div>
+        </div>
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M8 24L16 8l8 16" stroke="url(#g3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 20h12" stroke="url(#g3)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="g3" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">−40<span class="spec-unit">dB</span></div>
+          <div class="spec-card-label">Noise Reduction</div>
+          <div class="spec-card-detail">Industry-leading ANC performance</div>
+        </div>
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 16q4-8 10-8t10 8-10 8-10-8z" stroke="url(#g4)" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="2" fill="url(#g4)"/>
+              <defs><linearGradient id="g4" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">5.0</div>
+          <div class="spec-card-label">Bluetooth</div>
+          <div class="spec-card-detail">Multipoint connection · LDAC</div>
+        </div>
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="10" y="6" width="12" height="20" rx="6" stroke="url(#g5)" stroke-width="1.5"/>
+              <path d="M13 26q3 4 6 0" stroke="url(#g5)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs><linearGradient id="g5" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">8</div>
+          <div class="spec-card-label">Microphones</div>
+          <div class="spec-card-detail">Precision dual array system</div>
+        </div>
+
+        <div class="spec-card" role="listitem">
+          <div class="spec-card-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M8 10l8-4 8 4v12l-8 4-8-4V10z" stroke="url(#g6)" stroke-width="1.5"/>
+              <path d="M8 10l8 4 8-4M16 14v10" stroke="url(#g6)" stroke-width="1.5"/>
+              <defs><linearGradient id="g6" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0050FF"/><stop offset="1" stop-color="#00D6FF"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="spec-card-value">250<span class="spec-unit">g</span></div>
+          <div class="spec-card-label">Weight</div>
+          <div class="spec-card-detail">Featherlight all-day wear</div>
+        </div>
+
+      </div><!-- /.specs-grid -->
+    </div><!-- /.specs-container -->
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURES STRIP — Horizontal scroll
+  ═══════════════════════════════════════════ -->
+  <section class="features-strip" aria-labelledby="features-heading">
+    <div class="features-strip-inner">
+      <div class="feature-item">
+        <div class="feature-number">01</div>
+        <div class="feature-label">Speak-to-Chat</div>
+        <div class="feature-desc">Pause playback automatically when you start talking</div>
+      </div>
+      <div class="feature-divider" aria-hidden="true"></div>
+      <div class="feature-item">
+        <div class="feature-number">02</div>
+        <div class="feature-label">Ambient Sound</div>
+        <div class="feature-desc">Stay aware of your surroundings without removing headphones</div>
+      </div>
+      <div class="feature-divider" aria-hidden="true"></div>
+      <div class="feature-item">
+        <div class="feature-number">03</div>
+        <div class="feature-label">DSEE Extreme™</div>
+        <div class="feature-desc">AI upscaling restores quality lost in compressed audio</div>
+      </div>
+      <div class="feature-divider" aria-hidden="true"></div>
+      <div class="feature-item">
+        <div class="feature-number">04</div>
+        <div class="feature-label">360 Reality Audio</div>
+        <div class="feature-desc">Spatial sound places music all around you</div>
+      </div>
+      <div class="feature-divider" aria-hidden="true"></div>
+      <div class="feature-item">
+        <div class="feature-number">05</div>
+        <div class="feature-label">Touch Controls</div>
+        <div class="feature-desc">Intuitive touch panel on the right ear cup</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FINAL CTA — Buy section
+  ═══════════════════════════════════════════ -->
+  <section class="buy-section" id="buy" aria-labelledby="buy-heading">
+    <div class="buy-bg-glow" aria-hidden="true"></div>
+    <div class="buy-content">
+      <div class="buy-product-label">Sony WH‑1000XM6</div>
+      <h2 class="buy-headline" id="buy-heading">
+        Hear everything.<br/>
+        <span class="gradient-text-blue">Feel nothing else.</span>
+      </h2>
+      <p class="buy-body">The definitive noise-cancelling headphones for those who demand more from their audio.</p>
+      <div class="buy-price-row">
+        <span class="buy-price">$399</span>
+        <span class="buy-price-note">Free shipping · Free returns</span>
+      </div>
+      <div class="buy-actions">
+        <a href="#" class="btn-primary btn-large" id="buy-cta-btn">Pre-order Now</a>
+        <a href="#specs" class="btn-ghost" id="buy-specs-link">Compare models</a>
+      </div>
+      <div class="buy-availability">
+        <span class="availability-dot" aria-hidden="true"></span>
+        Available August 2026 · Matte Black · Platinum Silver
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-sony">Sony</span>
+        <span class="footer-tagline">Make. Believe.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Use</a>
+        <a href="#" class="footer-link">Accessibility</a>
+        <a href="#" class="footer-link">Contact</a>
+      </nav>
+      <div class="footer-copy">
+        © 2026 Sony Corporation. All rights reserved.<br/>
+        WH-1000XM6 is a trademark of Sony Corporation.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Loading overlay -->
+  <div class="loading-overlay" id="loading-overlay" aria-label="Loading" role="status">
+    <div class="loading-inner">
+      <div class="loading-logo">Sony</div>
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+      </div>
+      <div class="loading-text" id="loading-text">Loading experience...</div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
